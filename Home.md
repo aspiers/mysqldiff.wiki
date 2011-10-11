@@ -1,3 +1,5 @@
+# mysqldiff development wiki
+
 *Update! - 6th October 2011*
 
 Hi all, Adam here again.  For several years I didn't need to use MySQL, during which time I stopped maintaining mysqldiff.  However, in my spare time I am now working on a new project which does use it, therefore I've started doing a bit of maintenance again.
