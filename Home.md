@@ -1,3 +1,4 @@
+
 # mysqldiff development wiki
 
 *Update! - 6th October 2011*
