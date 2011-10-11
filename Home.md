@@ -1,4 +1,3 @@
-
 # mysqldiff development wiki
 
 *Update! - 6th October 2011*
@@ -25,7 +24,7 @@ However it's recommended that you install via normal CPAN installation procedure
 
 ## git development repository
 
-* github repository: http://github.com/aspiers/mysqldiff/commits/master
+* github repository: http://github.com/aspiers/mysqldiff/
 
 ## Support, bug tracker
 
