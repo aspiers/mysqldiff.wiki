@@ -22,10 +22,6 @@ For downloads, see the CPAN page: http://search.cpan.org/dist/MySQL-Diff/
 
 However it's recommended that you install via normal CPAN installation procedures.
 
-## git development repository
-
-* github repository: http://github.com/aspiers/mysqldiff/
-
 ## Support, bug tracker
 
 If you encounter a problem, please check the bug tracker to see
@@ -36,6 +32,19 @@ whether it is a known issue:
 If your issue is not listed and you are fairly sure it is a bug,
 please follow the "Report a new bug" link.  Otherwise mail me
 at mysqldiff@adamREMOVE THISspiers.org
+
+## How to contribute
+
+The git development repository is here: http://github.com/aspiers/mysqldiff/
+
+Please *only* submit patches via [github pull requests](https://help.github.com/articles/using-pull-requests/).  Here are some common-sense guidelines for maximising the chance of your patch being accepted:
+
+* *DON'T* submit a patch without first checking the bug tracker to see if someone else has already worked on the same issue.
+* Each patch should be a logical set of changes, containing not only code changes but any corresponding changes to tests and documentation.
+* Don't mix different issues within the same patch.
+* Write a good commit message that makes it clear what the patch does.
+* If you have a series of patches which are related and cumulatively inter-dependent, submit them as a separate git branch.
+
 
 ## CPAN Testers reports
 
