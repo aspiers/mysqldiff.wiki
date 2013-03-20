@@ -4,9 +4,7 @@
 
 Hi all, Adam here again.  For several years I didn't need to use MySQL, during which time I stopped maintaining mysqldiff.  However, in my spare time I am now working on a new project which does use it, therefore I've started doing a bit of maintenance again.
 
-I'm still pretty busy but I've found time to merge two big patches, fix a number of issues, and upload a new release to CPAN.  There is a [git repository](https://github.com/aspiers/mysqldiff) available to make it easy for people to do [friendly forks](http://github.com/aspiers/mysqldiff/fork) which could eventually get merged back into my releases.  If you have a patch, please use git and make it available on github via this forking mechanism.
-
-There's also a CPAN bug/issue tracker linked below. Please make sure your issue is submitted to that tracker.  Thanks!
+I'm still very busy but I found time to merge two big patches, fix a number of issues, and upload a new release to CPAN.  There's also a CPAN bug/issue tracker linked below.  Please make sure your issue is submitted to that tracker.
 
 ## Home page
 
@@ -37,14 +35,20 @@ at mysqldiff@adamREMOVE THISspiers.org
 
 The git development repository is here: http://github.com/aspiers/mysqldiff/
 
-Please *only* submit patches via [github pull requests](https://help.github.com/articles/using-pull-requests/).  Here are some common-sense guidelines for maximising the chance of your patch being accepted:
+Please *only* submit patches via [github pull requests](https://help.github.com/articles/using-pull-requests/). 
+
+Even better, if you feel that you can contribute code, there is a [git repository](https://github.com/aspiers/mysqldiff) available to make it easy for people to do [friendly forks](http://github.com/aspiers/mysqldiff/fork) which could eventually get merged back into my releases.  If you have patches, please read [7 principles for contributing patches to software projects](http://blog.adamspiers.org/2012/11/10/7-principles-for-contributing-patches-to-software-projects/), and then use git to make your patches available on github via [pull requests](https://help.github.com/articles/using-pull-requests).
+
+Thanks a lot!
+
+
+ Here are some common-sense guidelines for maximising the chance of your patch being accepted:
 
 * *DON'T* submit a patch without first checking the bug tracker to see if someone else has already worked on the same issue.
 * Each patch should be a logical set of changes, containing not only code changes but any corresponding changes to tests and documentation.
 * Don't mix different issues within the same patch.
 * Write a good commit message that makes it clear what the patch does.
 * If you have a series of patches which are related and cumulatively inter-dependent, submit them as a separate git branch.
-
 
 ## CPAN Testers reports
 
