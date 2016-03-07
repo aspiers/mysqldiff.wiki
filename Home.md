@@ -8,7 +8,7 @@ I'm still very busy but I found time to merge two big patches, fix a number of i
 
 ## Home page
 
-* http://adamspiers.org/computing/mysqldiff/
+* http://aspiers.github.io/mysqldiff/
 
 ## Documentation
 
