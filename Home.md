@@ -28,8 +28,8 @@ whether it is a known issue:
 * https://rt.cpan.org/Public/Dist/Display.html?Name=MySQL-Diff
 
 If your issue is not listed and you are fairly sure it is a bug,
-please follow the "Report a new bug" link.  Otherwise mail me
-at mysqldiff@adamREMOVE THISspiers.org
+please follow the "Report a new bug" link.  Otherwise check out
+https://github.com/aspiers/mysqldiff/blob/master/CONTRIBUTING.md
 
 ## How to contribute
 
